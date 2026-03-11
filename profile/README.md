@@ -21,7 +21,8 @@ Bem-vindo à **IFlow-IFPR-2026**! Somos uma equipe focada em desenvolver soluç�
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white" alt="Spring Boot" />
 </p>
 
 ---
@@ -45,5 +46,5 @@ Bem-vindo à **IFlow-IFPR-2026**! Somos uma equipe focada em desenvolver soluç�
 ---
 
 <div align="center">
-  <sub>Feito com ❤️ (e muito café) pela equipe IFerno.</sub>
+  <sub>Feito com ❤️ (e muito café) pela equipe IFlow.</sub>
 </div>
